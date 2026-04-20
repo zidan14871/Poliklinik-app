@@ -8,9 +8,13 @@
     "require": {
         "php": "^8.2",
         "laravel/framework": "^11.31",
+<<<<<<< HEAD
         "laravel/reverb": "^1.10",
         "laravel/tinker": "^2.9",
         "maatwebsite/excel": "^3.1"
+=======
+        "laravel/tinker": "^2.9"
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",

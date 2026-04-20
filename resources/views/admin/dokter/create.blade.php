@@ -1,5 +1,6 @@
 <x-layouts.app title="Tambah Dokter">
 
+<<<<<<< HEAD
     {{-- Header --}}
     <div class="flex items-center gap-3 mb-6">
         <a href="{{ route('dokter.index') }}" class="flex items-center justify-center w-9 h-9 rounded-lg 
@@ -160,5 +161,38 @@
             </form>
         </div>
     </div>
+=======
+<div class="mb-6">
+    <h2 class="text-xl font-bold text-slate-800">
+        Tambah Dokter
+    </h2>
+</div>
+
+<form action="{{ route('dokter.store') }}" method="POST">
+@csrf
+
+<div class="mb-4">
+    <label class="block mb-1">Nama Dokter</label>
+    <input type="text" name="nama_dokter"
+        class="w-full border px-3 py-2 rounded">
+</div>
+
+<div class="mb-4">
+    <label class="block mb-1">Poli</label>
+    <select name="id_poli" class="w-full border px-3 py-2 rounded">
+        @foreach($polis as $poli)
+            <option value="{{ $poli->id }}">
+                {{ $poli->nama_poli }}
+            </option>
+        @endforeach
+    </select>
+</div>
+
+<button class="bg-blue-600 text-white px-4 py-2 rounded">
+    Simpan
+</button>
+
+</form>
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
 
 </x-layouts.app>

@@ -14,7 +14,11 @@ return new class extends Migration
         Schema::create('periksa', function (Blueprint $table) {
             $table->id();
             $table->foreignId('id_daftar_poli')->constrained('daftar_poli')->cascadeOnDelete();
+<<<<<<< HEAD
             $table->dateTime('tanggal_periksa');
+=======
+            $table->dateTime('tgl_periksa');
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
             $table->text('catatan')->nullable();
             $table->integer('biaya_periksa')->nullable();
             $table->timestamps();

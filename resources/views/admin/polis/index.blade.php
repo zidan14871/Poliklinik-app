@@ -92,5 +92,9 @@
         </div>
     </div>
 
+<<<<<<< HEAD
 </x-layouts.app>
 Menampilkan index polis.txt.
+=======
+</x-layouts.app>
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8

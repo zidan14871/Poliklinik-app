@@ -88,3 +88,7 @@
 </body>
 
 </html>
+<<<<<<< HEAD
+=======
+Menampilkan app.txt.
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8

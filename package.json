@@ -15,8 +15,12 @@
         "vite": "^6.0.11"
     },
     "dependencies": {
+<<<<<<< HEAD
         "daisyui": "^5.5.19",
         "laravel-echo": "^2.3.4",
         "pusher-js": "^8.5.0"
+=======
+        "daisyui": "^5.5.19"
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
     }
 }

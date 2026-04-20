@@ -11,10 +11,13 @@
         font-family: 'Plus Jakarta Sans', sans-serif;
     }
 
+<<<<<<< HEAD
     html, body {
         height: 100%;
     }
 
+=======
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
     body {
         @apply bg-[#f1f5f9];
     }
@@ -44,11 +47,17 @@
         @apply flex-1 flex flex-col min-h-screen min-w-0;
     }
 
+<<<<<<< HEAD
     /* CONTENT SCROLL (FIX UTAMA DI SINI) */
     .main-scroll {
         @apply flex-1 p-[28px];
         overflow-y: auto;
         scroll-behavior: smooth;
+=======
+    /* CONTENT SCROLL */
+    .main-scroll {
+        @apply flex-1 p-[28px];
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
     }
 
     /* MOBILE */

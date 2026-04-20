@@ -41,7 +41,11 @@ class AuthController extends Controller
     public function register(Request $request)
     {
         $request->validate([
+<<<<<<< HEAD
             'name'     => 'required|string|max:255',
+=======
+            'nama'     => 'required|string|max:255',
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
             'alamat'   => 'required|string|max:255',
             'no_ktp'   => 'required|string|max:20',
             'no_hp'    => 'required|string|max:20',
@@ -54,7 +58,11 @@ class AuthController extends Controller
         }
 
         User::create([
+<<<<<<< HEAD
             'name'     => $request->name,
+=======
+            'nama'     => $request->nama,
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
             'alamat'   => $request->alamat,
             'no_ktp'   => $request->no_ktp,
             'no_hp'    => $request->no_hp,

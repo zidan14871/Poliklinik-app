@@ -1,4 +1,5 @@
 <x-layouts.app title="Admin Dashboard">
+<<<<<<< HEAD
 
     <h1 class="mb-4 text-xl font-bold">Dashboard Admin</h1>
 
@@ -67,4 +68,7 @@
         </div>
     </div>
 
+=======
+    <h1 class="m1-4">Halo Selamat Datang Admin</h1>
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
 </x-layouts.app>

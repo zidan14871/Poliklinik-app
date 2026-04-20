@@ -58,4 +58,8 @@
         icon.classList.add('fa-expand');
     }
 }
+<<<<<<< HEAD
 </script>
+=======
+</script>
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8

@@ -57,8 +57,14 @@ class User extends Authenticatable
         return $this->belongsTo(Poli::class, 'id_poli');
     }
 
+<<<<<<< HEAD
     public function jadwalPeriksa()
     {
         return $this->hasMany(jadwalPeriksa::class, 'id_dokter');
+=======
+   public function jadwalPeriksa()
+    {
+        return $this->hasMany(JadwalPeriksa::class, 'id_dokter');
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
     }
 }

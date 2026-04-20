@@ -2,9 +2,17 @@
 
 namespace App\Http\Controllers\Admin;
 
+<<<<<<< HEAD
 use App\Http\Controllers\Controller;
 use App\Models\Poli;
 use Illuminate\Http\Request;
+=======
+use App\Http\Controllers\Admin\PoliController;
+use App\Http\Controllers\Controller;
+use App\Models\Poli;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Route;
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
 
 class PoliController extends Controller
 {
@@ -27,9 +35,15 @@ class PoliController extends Controller
         ]);
 
         Poli::create($validated);
+<<<<<<< HEAD
 
         return redirect()->route('polis.index')
             ->with('success', 'Poli berhasil ditambahkan');
+=======
+        return redirect()->route('polis.index')
+            ->with('success', 'Poli berhasil di tambahkan')
+            ->with('type', 'success');
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
     }
 
     public function edit($id)
@@ -49,7 +63,11 @@ class PoliController extends Controller
         $poli->update($validated);
 
         return redirect()->route('polis.index')
+<<<<<<< HEAD
             ->with('success', 'Poli berhasil diupdate');
+=======
+            ->with('success', 'Polis berhasil di update');
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
     }
 
     public function destroy($id)
@@ -58,6 +76,10 @@ class PoliController extends Controller
         $poli->delete();
 
         return redirect()->route('polis.index')
+<<<<<<< HEAD
             ->with('success', 'Poli berhasil dihapus');
+=======
+            ->with('success', 'Polis berhasil di hapus !');
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
     }
 }

@@ -29,7 +29,11 @@
                     </label>
                     <label class="input input-bordered flex items-center gap-3 w-full rounded-[10px] border-slate-200 bg-slate-50">
                         <i class="fas fa-user text-slate-400 text-[0.82rem]"></i>
+<<<<<<< HEAD
                         <input type="text" name="name" placeholder="Nama Lengkap"
+=======
+                        <input type="text" name="nama" value="{{ old('nama') }}"
+>>>>>>> 560471751d6c4635e20b86cda26e6142c14df4d8
                                placeholder="Masukkan nama lengkap..."
                                class="grow bg-transparent text-slate-800 text-[0.88rem]"
                                required>
